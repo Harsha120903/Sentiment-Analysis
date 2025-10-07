@@ -1,0 +1,9 @@
+# .gitignore
+venv/
+__pycache__/
+*.pyc
+models/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
