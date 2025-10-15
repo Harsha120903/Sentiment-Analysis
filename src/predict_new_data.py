@@ -21,7 +21,7 @@ def clean_text(text):
     text = text.lower()
     # Add any additional cleaning steps you used during training
     return text
-
+    
 # Max length used in training
 MAX_LEN = 20
 
